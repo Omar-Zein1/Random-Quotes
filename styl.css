@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+
+    text-decoration: none;
+    list-style: none;
+
+    border: none;
+    outline: none;
+
+    position: relative;
+    scrollbar-width: none;
+}
+body{
+    max-width: 100svw;
+    height: 100svh;
+    font-family: "Tektur", sans-serif;
+    background-image: linear-gradient(to left top,magenta,rgb(158, 2, 158),black);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+section{
+    border-radius: 20px;
+    padding: 50px 50px;
+    width: 80%;
+    background-color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 0 20px white;
+}
+.buttons{
+    display: flex;
+    gap: 10px;
+    color: magenta;
+    width: fit-content;
+}
+.refresh,.copy{
+    transition: 0.2s;
+}
+.refresh:hover , .copy:hover{
+    color: grey;
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 10px magenta);
+}
+.refresh:active , .copy:active{
+    transform: scale(0.95);
+}
+@media (max-width:768px) {
+    section{
+        padding: 25px 20px;
+        flex-direction: column;
+    }
+}
